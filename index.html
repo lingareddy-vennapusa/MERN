@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MERN Stack Complete Learning Guide</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 MERN Stack Learning Guide</h1>
+            <p>Complete Index for Full-Stack Development</p>
+        </div>
+        
+        <div class="info-box">
+            <h3>📚 What's Included:</h3>
+            <p>This comprehensive guide covers all 7 technologies in the MERN stack with complete learning indexes, features, use cases, and topics from basics to advanced.</p>
+        </div>
+        
+        <div class="tech-grid">
+            <div class="tech-card">HTML</div>
+            <div class="tech-card">CSS</div>
+            <div class="tech-card">JavaScript</div>
+            <div class="tech-card">React</div>
+            <div class="tech-card">Node.js</div>
+            <div class="tech-card">Express.js</div>
+            <div class="tech-card">MongoDB</div>
+        </div>
+        
+        <div class="download-section">
+            <button class="download-btn" onclick="generatePDF()">
+                📥 Download PDF Guide
+            </button>
+        </div>
+        
+        <div id="status"></div>
+        
+        <div class="info-box">
+            <h3>💡 How to Use:</h3>
+            <p><strong>Option 1:</strong> Click the button above to download the PDF version.</p>
+            <p><strong>Option 2:</strong> Use your browser's Print function (Ctrl+P / Cmd+P) and select "Save as PDF".</p>
+            <p><strong>Option 3:</strong> Right-click on this page and select "Print" then save as PDF.</p>
+        </div>
+        
+        <div class="footer">
+            <p>Best of luck with your MERN Stack journey, Lingareddy! 🎯</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">Study consistently, build projects, and you'll master full-stack development!</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script>
+        const content = `
+MERN STACK COMPLETE LEARNING GUIDE
+For: Lingareddy
+===================================
+
+TABLE OF CONTENTS
+-----------------
+1. HTML (HyperText Markup Language)
+2. CSS (Cascading Style Sheets)
+3. JavaScript
+4. React
+5. Node.js
+6. Express.js
+7. MongoDB
+8. Learning Path Recommendation
+
+===================================
+1. HTML (HYPERTEXT MARKUP LANGUAGE)
+===================================
+
+WHY HTML IS USED:
+- Foundation of all web pages - structures content on the web
+- Creates the skeleton/framework of websites
+- Makes content readable by browsers
+- Enables semantic meaning to content for accessibility and SEO
+
+KEY FEATURES:
+- Simple, easy-to-learn markup language
+- Platform-independent
+- Supports multimedia (images, videos, audio)
+- Works seamlessly with CSS and JavaScript
+- Semantic elements for better structure
+
+COMPLETE LEARNING INDEX:
+
+BASICS
+- Introduction to HTML and web development
+- HTML document structure (DOCTYPE, html, head, body)
+- Basic tags: headings (h1-h6), paragraphs, line breaks
+- Comments in HTML
+- Text formatting (bold, italic, underline, strikethrough)
+- HTML attributes and their usage
+
+TEXT AND CONTENT
+- Links and anchor tags (href, target attributes)
+- Images (img tag, alt text, width, height)
+- Lists (ordered, unordered, description lists)
+- Tables (table, tr, td, th, colspan, rowspan)
+- Divisions and spans (div, span)
+- Preformatted text and code blocks
+
+FORMS AND INPUT
+- Form basics (form tag, action, method)
+- Input types (text, password, email, number, date, etc.)
+- Textareas and select dropdowns
+- Radio buttons and checkboxes
+- Labels and fieldsets
+- Form validation attributes (required, pattern, min, max)
+- Submit and reset buttons
+
+SEMANTIC HTML5
+- Header, nav, main, article, section
+- Aside, footer
+- Figure and figcaption
+- Time, mark, progress elements
+- Importance of semantic HTML for SEO and accessibility
+
+MULTIMEDIA
+- Audio element and controls
+- Video element and controls
+- Embedding YouTube and external content
+- Canvas basics
+- SVG basics
+
+ADVANCED CONCEPTS
+- HTML entities and special characters
+- Meta tags (viewport, description, keywords, charset)
+- Open Graph tags for social media
+- Iframes and embedding
+- Data attributes (data-*)
+- Accessibility (ARIA labels, roles, alt text best practices)
+- Microdata and structured data
+
+===================================
+2. CSS (CASCADING STYLE SHEETS)
+===================================
+
+WHY CSS IS USED:
+- Styles and beautifies HTML content
+- Controls layout, colors, fonts, and visual presentation
+- Enables responsive design for different devices
+- Improves user experience through visual appeal
+- Separates content from presentation
+
+KEY FEATURES:
+- Powerful selectors for targeting elements
+- Cascading and inheritance system
+- Responsive design capabilities
+- Animations and transitions
+- Flexbox and Grid for modern layouts
+- Cross-browser compatibility
+
+COMPLETE LEARNING INDEX:
+
+BASICS
+- Introduction to CSS and its role
+- CSS syntax (selectors, properties, values)
+- Three ways to add CSS (inline, internal, external)
+- CSS comments
+- Color systems (named, hex, RGB, RGBA, HSL)
+- Units (px, em, rem, %, vh, vw)
+
+SELECTORS
+- Element, class, and ID selectors
+- Universal selector (*)
+- Grouping selectors
+- Descendant and child selectors
+- Adjacent and general sibling selectors
+- Attribute selectors
+- Pseudo-classes (:hover, :focus, :active, :nth-child, etc.)
+- Pseudo-elements (::before, ::after, ::first-letter, etc.)
+- Specificity and cascade
+
+TEXT AND FONTS
+- Font properties (family, size, weight, style)
+- Google Fonts and web fonts
+- Text properties (align, decoration, transform, spacing)
+- Line height and letter spacing
+- Text shadows
+- Web-safe fonts
+
+BOX MODEL
+- Understanding the box model (content, padding, border, margin)
+- Width and height
+- Box-sizing property
+- Margin collapse
+- Padding and margins
+- Borders (style, width, color, radius)
+
+COLORS AND BACKGROUNDS
+- Background properties (color, image, repeat, position, size)
+- Gradients (linear, radial)
+- Multiple backgrounds
+- Background-attachment (parallax effect)
+- Opacity and transparency
+
+LAYOUT TECHNIQUES
+- Display property (block, inline, inline-block, none)
+- Position property (static, relative, absolute, fixed, sticky)
+- Z-index and stacking context
+- Float and clear
+- Overflow property
+
+FLEXBOX
+- Flex container properties
+- Flex item properties
+- Align-self and align-content
+- Flex wrap
+- Use cases and practical layouts
+
+CSS GRID
+- Grid container setup
+- Grid template (columns, rows, areas)
+- Grid gaps and placement
+- Auto-fit and auto-fill
+- Minmax function
+- Responsive grids
+
+RESPONSIVE DESIGN
+- Media queries (@media)
+- Mobile-first vs desktop-first approach
+- Breakpoints for different devices
+- Responsive units
+- Responsive images
+- Viewport meta tag
+
+TRANSITIONS AND ANIMATIONS
+- CSS transitions
+- CSS animations (@keyframes)
+- Animation properties
+- Transform property
+- 3D transforms
+
+ADVANCED CSS
+- CSS variables (custom properties)
+- Calc() function
+- CSS filters
+- Blend modes
+- Clip-path and masks
+- Modern CSS features
+
+BEST PRACTICES
+- BEM naming convention
+- CSS organization and architecture
+- Performance optimization
+- Browser compatibility
+
+===================================
+3. JAVASCRIPT
+===================================
+
+WHY JAVASCRIPT IS USED:
+- Adds interactivity and dynamic behavior to websites
+- Runs in the browser (client-side) and server (Node.js)
+- Manipulates DOM elements in real-time
+- Handles user events and responses
+- Makes asynchronous requests to servers
+- Powers modern web applications
+
+KEY FEATURES:
+- Dynamic, weakly-typed language
+- Event-driven and functional programming support
+- Asynchronous programming (Promises, async/await)
+- Rich ecosystem and libraries
+- Runs on multiple platforms
+- First-class functions and closures
+
+COMPLETE LEARNING INDEX:
+
+FUNDAMENTALS
+- Introduction to JavaScript
+- Setting up development environment
+- Console and debugging basics
+- JavaScript in HTML
+- Comments and code structure
+
+VARIABLES AND DATA TYPES
+- Variables (var, let, const)
+- Hoisting concept
+- Primitive types
+- typeof operator
+- Type conversion and coercion
+- Template literals
+
+OPERATORS
+- Arithmetic operators
+- Assignment operators
+- Comparison operators
+- Logical operators
+- Ternary operator
+- Nullish coalescing
+- Optional chaining
+
+CONTROL FLOW
+- if, else statements
+- Switch statements
+- Loops (for, while, do-while)
+- For...of and for...in loops
+- Break and continue
+
+FUNCTIONS
+- Function declarations vs expressions
+- Arrow functions
+- Parameters and arguments
+- Return statements
+- Callback functions
+- Higher-order functions
+- IIFE
+
+ARRAYS
+- Creating and accessing arrays
+- Array methods (push, pop, shift, unshift)
+- forEach, map, filter, reduce
+- Array destructuring
+- Spread operator
+
+OBJECTS
+- Creating objects
+- Object methods
+- this keyword
+- Object destructuring
+- JSON
+
+DOM MANIPULATION
+- Understanding the DOM
+- Selecting elements
+- Changing content
+- Modifying attributes and styles
+- Event listeners
+- Form handling
+
+ES6+ FEATURES
+- Let and const
+- Arrow functions
+- Template literals
+- Destructuring
+- Spread and rest operators
+- Classes
+- Modules
+- Promises
+- Async/await
+
+ASYNCHRONOUS JAVASCRIPT
+- Synchronous vs asynchronous
+- setTimeout and setInterval
+- Callbacks
+- Promises
+- Async/await
+- Fetch API
+
+ADVANCED CONCEPTS
+- Closures
+- Prototypes
+- Inheritance
+- this keyword
+- Event loop
+- Error handling
+
+BROWSER APIS
+- Local Storage
+- Cookies
+- Geolocation API
+- Fetch API
+
+BEST PRACTICES
+- Code organization
+- Naming conventions
+- DRY principle
+- Performance optimization
+- Security basics
+
+===================================
+4. REACT
+===================================
+
+WHY REACT IS USED:
+- Builds dynamic and interactive user interfaces
+- Component-based architecture for reusable code
+- Virtual DOM for efficient rendering
+- Declarative approach makes code predictable
+- Large ecosystem and community support
+- Powers single-page applications (SPAs)
+
+KEY FEATURES:
+- Component-based architecture
+- Virtual DOM and reconciliation
+- JSX syntax
+- Unidirectional data flow
+- Hooks for state management
+- Rich ecosystem
+
+COMPLETE LEARNING INDEX:
+
+BASICS
+- Introduction to React
+- Setting up environment
+- Understanding SPA
+- React Developer Tools
+
+JSX
+- What is JSX
+- JSX syntax and rules
+- Expressions in JSX
+- Attributes in JSX
+- Conditional rendering
+
+COMPONENTS
+- Functional components
+- Props
+- Component composition
+- Children prop
+
+STATE MANAGEMENT
+- Understanding state
+- useState hook
+- Updating state
+- Lifting state up
+- State vs props
+
+EVENT HANDLING
+- Handling events
+- Passing arguments
+- Synthetic events
+- Form events
+- Controlled components
+
+LISTS AND KEYS
+- Rendering lists
+- Keys in React
+- Dynamic lists
+
+FORMS
+- Controlled components
+- Form submission
+- Multiple inputs
+- Form validation
+
+COMPONENT LIFECYCLE
+- useEffect hook
+- Effect dependencies
+- Cleanup functions
+
+HOOKS
+- Rules of hooks
+- useState
+- useEffect
+- useContext
+- useReducer
+- useCallback
+- useMemo
+- useRef
+- Custom hooks
+
+CONTEXT API
+- Creating context
+- Context Provider
+- useContext hook
+
+REACT ROUTER
+- Installing React Router
+- Route component
+- Link and NavLink
+- useNavigate
+- useParams
+- Nested routes
+- Protected routes
+
+STATE MANAGEMENT LIBRARIES
+- Redux fundamentals
+- Redux Toolkit
+- Zustand
+
+PERFORMANCE OPTIMIZATION
+- React.memo
+- useMemo
+- useCallback
+- Code splitting
+- Lazy loading
+
+ADVANCED PATTERNS
+- Higher-Order Components
+- Render props
+- Compound components
+- Portals
+- Error boundaries
+
+STYLING IN REACT
+- CSS modules
+- Styled-components
+- Tailwind CSS
+- Inline styles
+
+API INTEGRATION
+- Fetch API
+- Axios
+- React Query
+- Loading states
+- Error handling
+
+TESTING
+- Jest basics
+- React Testing Library
+- Unit testing
+
+BEST PRACTICES
+- Component structure
+- Folder organization
+- Performance best practices
+
+===================================
+5. NODE.JS
+===================================
+
+WHY NODE.JS IS USED:
+- Runs JavaScript on the server-side
+- Builds scalable network applications
+- Non-blocking, event-driven architecture
+- Single language for full-stack development
+- Huge ecosystem (NPM)
+
+KEY FEATURES:
+- Built on Chrome's V8 engine
+- Asynchronous and event-driven
+- Single-threaded with event loop
+- Cross-platform
+- NPM package manager
+- Fast execution
+
+COMPLETE LEARNING INDEX:
+
+BASICS
+- Introduction to Node.js
+- Installing Node.js and NPM
+- Node.js REPL
+- V8 engine
+- Event-driven architecture
+
+NODE.JS FUNDAMENTALS
+- Global objects
+- Module system
+- require() function
+- Built-in modules
+- Event loop
+
+CORE MODULES
+- fs (File System)
+- path
+- os
+- http
+- events
+- stream
+- buffer
+- url
+- crypto
+
+NPM
+- Understanding package.json
+- Installing packages
+- NPM scripts
+- Dependencies
+- Package-lock.json
+
+FILE SYSTEM OPERATIONS
+- Reading files
+- Writing files
+- Deleting files
+- Working with directories
+- File streams
+
+CREATING WEB SERVERS
+- HTTP module
+- Creating server
+- Handling requests
+- Routing basics
+- Serving static files
+
+ASYNCHRONOUS PROGRAMMING
+- Callbacks
+- Promises
+- Async/await
+- Error handling
+
+STREAMS
+- Types of streams
+- Piping streams
+- Stream events
+
+EVENTS
+- EventEmitter class
+- Creating custom events
+- Listening to events
+
+EXPRESS.JS BASICS
+- Installing Express
+- Creating routes
+- Request and response
+- Middleware
+
+WORKING WITH DATABASES
+- Connecting to MongoDB
+- MySQL/PostgreSQL
+- Database drivers
+
+REST API DEVELOPMENT
+- RESTful principles
+- API endpoints
+- HTTP methods
+- Status codes
+- Error handling
+
+AUTHENTICATION & AUTHORIZATION
+- Session-based auth
+- JWT
+- Password hashing
+- OAuth 2.0
+
+SECURITY
+- Common vulnerabilities
+- Helmet.js
+- Rate limiting
+- Input validation
+- Environment variables
+
+ERROR HANDLING
+- Try-catch
+- Centralized error handling
+- Logging errors
+
+TESTING
+- Jest
+- Mocha and Chai
+- API testing
+
+REAL-TIME APPLICATIONS
+- WebSockets
+- Socket.io
+- Real-time chat
+
+ADVANCED TOPICS
+- Child processes
+- Cluster module
+- Worker threads
+- Process management
+- Caching strategies
+- Message queues
+- Microservices
+
+DEPLOYMENT
+- Environment variables
+- PM2
+- Reverse proxy
+- Cloud deployment
+- Docker
+- CI/CD
+
+===================================
+6. EXPRESS.JS
+===================================
+
+WHY EXPRESS.JS IS USED:
+- Simplifies Node.js server development
+- Minimal and flexible web framework
+- Robust routing system
+- Middleware support
+- Industry standard for Node.js backends
+
+KEY FEATURES:
+- Fast, minimalist framework
+- Powerful routing
+- Middleware ecosystem
+- Template engine support
+- HTTP utilities
+
+COMPLETE LEARNING INDEX:
+
+BASICS
+- Introduction to Express.js
+- Installing Express
+- First Express application
+- Project structure
+
+APPLICATION SETUP
+- Creating Express app
+- App settings
+- Environment variables
+- Port configuration
+
+ROUTING
+- Basic routing
+- Route methods
+- Route parameters
+- Query parameters
+- Route chaining
+
+EXPRESS ROUTER
+- Creating router instances
+- Modular routing
+- Route prefixing
+
+MIDDLEWARE
+- Middleware concept
+- Application-level middleware
+- Router-level middleware
+- Built-in middleware
+- Third-party middleware
+- Error-handling middleware
+- Custom middleware
+
+REQUEST AND RESPONSE
+- Request object
+- Response methods
+- Setting headers
+- Status codes
+- Sending files
+
+SERVING STATIC FILES
+- express.static middleware
+- Multiple directories
+- Virtual path prefix
+
+TEMPLATE ENGINES
+- Setting view engine
+- EJS, Pug, Handlebars
+- Rendering views
+
+FORM HANDLING
+- Parsing form data
+- File uploads (Multer)
+- Form validation
+
+REST API WITH EXPRESS
+- RESTful route design
+- CRUD operations
+- API versioning
+- Pagination
+
+ERROR HANDLING
+- Error middleware
+- 404 handler
+- Async error handling
+
+SECURITY
+- Helmet middleware
+- CORS
+- Rate limiting
+- Input validation
+- XSS protection
+
+AUTHENTICATION
+- Session-based auth
+- JWT authentication
+- Passport.js
+
+DATABASE INTEGRATION
+- MongoDB with Express
+- MySQL with Express
+- Mongoose
+
+REQUEST VALIDATION
+- express-validator
+- Validation rules
+- Sanitization
+
+FILE UPLOAD
+- Multer middleware
+- File filtering
+- File size limits
+
+TESTING EXPRESS APPS
+- Supertest
+- Testing routes
+- Integration tests
+
+PERFORMANCE & OPTIMIZATION
+- Compression
+- Caching
+- Query optimization
+- Load balancing
+
+ADVANCED TOPICS
+- WebSockets
+- GraphQL
+- Microservices
+- API documentation
+
+DEPLOYMENT
+- Production best practices
+- PM2
+- Nginx
+- SSL/TLS
+- Docker
+
+===================================
+7. MONGODB
+===================================
+
+WHY MONGODB IS USED:
+- NoSQL database for flexible data storage
+- Stores data in JSON-like documents
+- Horizontally scalable
+- High performance
+- Schema flexibility
+
+KEY FEATURES:
+- Document-oriented storage
+- Flexible schema
+- Indexing support
+- Aggregation framework
+- Replication and sharding
+- High availability
+
+COMPLETE LEARNING INDEX:
+
+BASICS
+- Introduction to MongoDB
+- SQL vs NoSQL
+- MongoDB architecture
+- Installing MongoDB
+- MongoDB Compass
+- MongoDB Atlas
+
+CORE CONCEPTS
+- Documents and collections
+- BSON format
+- Database hierarchy
+- MongoDB data types
+- ObjectId
+- Schema design
+
+MONGODB SHELL
+- Starting shell
+- Basic commands
+- Shell helpers
+
+DATABASE OPERATIONS
+- Creating databases
+- Switching databases
+- Dropping databases
+
+COLLECTION OPERATIONS
+- Creating collections
+- Dropping collections
+- Collection validation
+
+CRUD OPERATIONS - CREATE
+- insertOne()
+- insertMany()
+- Insert options
+
+CRUD OPERATIONS - READ
+- find()
+- findOne()
+- Query operators
+- Logical operators
+- Projection
+- Cursor methods
+
+CRUD OPERATIONS - UPDATE
+- updateOne()
+- updateMany()
+- Update operators
+- Upsert option
+
+CRUD OPERATIONS - DELETE
+- deleteOne()
+- deleteMany()
+
+INDEXES
+- Creating indexes
+- Types of indexes
+- Text indexes
+- Geospatial indexes
+- Index performance
+
+AGGREGATION FRAMEWORK
+- Pipeline concept
+- $match stage
+- $group stage
+- $project stage
+- $lookup (joins)
+- $unwind stage
+
+DATA MODELING
+- Embedding vs referencing
+- Relationship types
+- Schema design patterns
+- Denormalization
+
+SCHEMA VALIDATION
+- JSON Schema validation
+- Validation rules
+- Required fields
+
+MONGOOSE (ODM)
+- Introduction to Mongoose
+- Creating schemas
+- Schema types
+- Schema methods
+- Creating models
+- Queries with Mongoose
+- Population
+- Validation
+
+MONGOOSE ADVANCED
+- Subdocuments
+- Discriminators
+- Transactions
+- Middleware
+
+TRANSACTIONS
+- Understanding transactions
+- ACID properties
+- Multi-document transactions
+
+REPLICATION
+- Replica sets
+- Failover
+- Read preference
+
+SHARDING
+- Understanding sharding
+- Shard keys
+- When to shard
+
+PERFORMANCE OPTIMIZATION
+- Query optimization
+- Index usage
+- Bulk operations
+- Pagination
+
+SECURITY
+- Authentication
+- Authorization
+- RBAC
+- Encryption
+
+BACKUP AND RESTORE
+- mongodump
+- mongorestore
+- Backup strategies
+
+MONITORING
+- Database statistics
+- Performance monitoring
+- Slow query log
+
+MONGODB ATLAS
+- Setting up Atlas
+- Connection strings
+- Atlas security
+- Atlas backup
+
+ADVANCED TOPICS
+- Change streams
+- GridFS
+- Geospatial queries
+- Text search
+- Time series collections
+
+INTEGRATION
+- MongoDB with Node.js
+- REST API with MongoDB
+- GraphQL with MongoDB
+
+===================================
+LEARNING PATH RECOMMENDATION
+===================================
+
+SUGGESTED ORDER:
+
+1. HTML & CSS (2-3 weeks)
+   - Build 5-10 static web pages
+   - Practice layouts and responsiveness
+
+2. JavaScript (4-6 weeks)
+   - Master fundamentals thoroughly
+   - Build interactive projects
+
+3. React (4-5 weeks)
+   - Build multiple small projects
+   - Focus on hooks and state management
+
+4. Node.js & Express (3-4 weeks)
+   - Build REST APIs
+   - Understand backend concepts
+
+5. MongoDB (2-3 weeks)
+   - Practice CRUD operations
+   - Integrate with Express
+
+6. Full-Stack Projects (Ongoing)
+   - Combine everything
+   - Build real-world applications
+
+TOTAL ESTIMATED TIME: 15-21 weeks
+
+===================================
+FINAL TIPS FOR SUCCESS
+===================================
+
+✓ Practice consistently every day
+✓ Build projects while learning
+✓ Read documentation
+✓ Join developer communities
+✓ Debug your own code
+✓ Learn from mistakes
+✓ Stay updated with new features
+✓ Focus on fundamentals first
+✓ Don't rush through topics
+✓ Ask questions when stuck
+
+Good luck with your MERN Stack journey, Lingareddy!
+Keep coding and stay motivated! 🚀
+
+===================================
+        `;
+
+        function generatePDF() {
+            const statusDiv = document.getElementById('status');
+            statusDiv.innerHTML = '<div class="status">⏳ Generating your PDF...</div>';
+            
+            try {
+                const { jsPDF } = window.jspdf;
+                const doc = new jsPDF();
+                
+                const pageWidth = doc.internal.pageSize.getWidth();
+                const pageHeight = doc.internal.pageSize.getHeight();
+                const margin = 15;
+                const maxWidth = pageWidth - (margin * 2);
+                let yPosition = margin;
+                
+                const lines = content.split('\n');
+                
+                lines.forEach((line, index) => {
+                    if (yPosition > pageHeight - margin) {
+                        doc.addPage();
+                        yPosition = margin;
+                    }
+                    
+                    // Headers
+                    if (line.includes('===')) {
+                        doc.setFontSize(10);
+                        doc.setFont(undefined, 'normal');
+                    } else if (line.match(/^[0-9]\./)) {
+                        doc.setFontSize(14);
+                        doc.setFont(undefined, 'bold');
+                    } else if (line.match(/^[A-Z\s]+$/) && line.trim().length > 0 && line.trim().length < 50) {
+                        doc.setFontSize(12);
+                        doc.setFont(undefined, 'bold');
+                    } else if (line.startsWith('WHY ') || line.startsWith('KEY ') || line.startsWith('COMPLETE')) {
+                        doc.setFontSize(11);
+                        doc.setFont(undefined, 'bold');
+                    } else {
+                        doc.setFontSize(10);
+                        doc.setFont(undefined, 'normal');
+                    }
+                    
+                    const splitText = doc.splitTextToSize(line, maxWidth);
+                    
+                    splitText.forEach(textLine => {
+                        if (yPosition > pageHeight - margin) {
+                            doc.addPage();
+                            yPosition = margin;
+                        }
+                        doc.text(textLine, margin, yPosition);
+                        yPosition += 7;
+                    });
+                });
+                
+                doc.save('MERN_Stack_Complete_Guide_by_Lingareddy.pdf');
+                statusDiv.innerHTML = '<div class="status success">✅ PDF Downloaded Successfully!</div>';
+                
+                setTimeout(() => {
+                    statusDiv.innerHTML = '';
+                }, 3000);
+            } catch (error) {
+                statusDiv.innerHTML = '<div class="status error">❌ Error generating PDF. Please try using browser Print (Ctrl+P) instead.</div>';
+                console.error('PDF Generation Error:', error);
+            }
+        }
+    </script>
+</body>
+</html>
